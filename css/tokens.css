@@ -1,0 +1,77 @@
+/* ==========================================================================
+   Design Tokens — Regalo Digital Editorial · Luz Yesenia Huaman
+   Paleta: Crema papel, rosa empolvado, vino suave, oro antiguo cepillado
+   Tipografías: Bodoni Moda (Display), Jost (Lectura y UI), Pinyon Script (Firma)
+   ========================================================================== */
+
+:root {
+  /* Paleta editorial */
+  --color-cream: #f9f3ec;
+  --color-cream-deep: #f2e7dc;
+  --color-ivory: #fffbf6;
+  --color-blush: #e5c5c1;
+  --color-blush-soft: #efe0dc;
+  --color-blush-deep: #c99592;
+  --color-wine: #6e2d3d;
+  --color-wine-hover: #5c2331;
+  --color-wine-dark: #4d1d29;
+  --color-wine-deep: #39131d;
+  --color-gold: #b38b4d;
+  --color-gold-soft: #d9c08f;
+  --color-gold-pale: rgba(179, 139, 77, 0.28);
+  --color-ink: #2e1e22;
+  --color-ink-muted: #634b50;
+  --color-ink-soft: #7a6065;
+
+  /* Superficies con opacidad */
+  --surface-header: rgba(249, 243, 236, 0.86);
+  --surface-overlay: rgba(46, 30, 34, 0.72);
+  --border-hairline: rgba(179, 139, 77, 0.34);
+  --border-rose: rgba(201, 149, 146, 0.42);
+  --border-light: rgba(217, 192, 143, 0.32);
+
+  /* Familias tipográficas */
+  --font-display: 'Bodoni Moda', Georgia, 'Times New Roman', serif;
+  --font-body: 'Jost', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-script: 'Pinyon Script', Georgia, cursive;
+
+  /* Escala tipográfica fluida */
+  --text-hero: clamp(2.85rem, 6.2vw, 5.4rem);
+  --text-section: clamp(2.05rem, 3.8vw, 3.1rem);
+  --text-quote: clamp(1.45rem, 2.7vw, 2.25rem);
+  --text-wish: clamp(1.85rem, 3.8vw, 3rem);
+  --text-moment: clamp(1.45rem, 2.3vw, 2rem);
+  --text-body: clamp(0.98rem, 1.1vw, 1.06rem);
+  --text-small: 0.875rem;
+  --text-micro: 0.8125rem;
+
+  /* Sombras editoriales suaves (con desplazamiento real, nunca halos cero) */
+  --shadow-paper:
+    0 18px 46px -22px rgba(77, 29, 41, 0.14),
+    0 4px 12px -4px rgba(77, 29, 41, 0.06);
+  --shadow-envelope:
+    0 28px 64px -24px rgba(77, 29, 41, 0.2),
+    0 8px 20px -10px rgba(77, 29, 41, 0.1);
+  --shadow-button:
+    0 10px 24px -10px rgba(110, 45, 61, 0.42),
+    0 2px 6px rgba(77, 29, 41, 0.12);
+  --shadow-wax:
+    0 8px 18px -6px rgba(57, 19, 29, 0.45),
+    inset 0 2px 4px rgba(255, 251, 246, 0.22);
+
+  /* Espaciado */
+  --space-section: clamp(5rem, 10vw, 8.5rem);
+  --container-max: 74rem;
+  --container-narrow: 50rem;
+
+  /* Curvas de movimiento (Emil Design Engineering) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Capas */
+  --z-ambient: 0;
+  --z-content: 2;
+  --z-header: 40;
+  --z-modal: 80;
+}

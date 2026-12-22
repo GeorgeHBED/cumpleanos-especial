@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Una dedicatoria especial de cumpleaños de Anderson Huaman Machaca para Luz Yesenia Huaman."
+    />
+    <meta name="theme-color" content="#f9f3ec" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%236e2d3d'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23d9c08f' stroke-width='1.5' opacity='0.65'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='26' fill='%23f9f3ec'%3ELY%3C/text%3E%3C/svg%3E"
+    />
+    <title>Feliz cumpleaños, Luz Yesenia — Un detalle especial</title>
+
+    <!-- Tipografías editoriales: Bodoni Moda, Jost y Pinyon Script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body id="inicio">
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
+
+    <!-- Motas sutiles de luz dorada en canvas -->
+    <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
+
+    <!-- Encabezado editorial minimalista -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-inner">
+        <a class="brand-monogram" href="#inicio" aria-label="Volver al inicio">
+          <span id="brandMonogram">LY</span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-name" id="brandName">Luz Yesenia</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul class="nav-links">
+            <li><a class="nav-link" href="#carta">Carta</a></li>
+            <li><a class="nav-link" href="#album">Álbum</a></li>
+            <li><a class="nav-link" href="#momentos">Momentos</a></li>
+            <li><a class="nav-link" href="#deseo">Deseo</a></li>
+          </ul>
+
+          <button
+            type="button"
+            class="music-toggle"
+            id="musicToggle"
+            aria-pressed="false"
+            aria-label="Reproducir melodía ambiental"
+          >
+            <span class="music-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+            <span id="musicToggleText">Escuchar melodía</span>
+          </button>
+        </nav>
+      </div>
+      <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    </header>
+
+    <main id="contenido-principal">
+      <!-- PORTADA -->
+      <section class="hero" aria-labelledby="heroHeading">
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div class="hero-frame">
+          <!-- Ornamento botánico delicado superior izquierdo -->
+          <svg
+            class="hero-botanical hero-botanical--left"
+            viewBox="0 0 120 120"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 108C20 72 44 42 84 18"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M28 76C18 68 18 54 30 48C38 56 38 68 28 76Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <path
+              d="M46 56C44 42 52 32 66 30C66 44 58 52 46 56Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <path
+              d="M36 74C52 72 62 64 68 50C54 50 44 58 36 74Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <circle cx="90" cy="14" r="2.2" fill="currentColor" />
+            <circle cx="100" cy="24" r="1.4" fill="currentColor" opacity="0.65" />
+          </svg>
+
+          <!-- Ornamento botánico delicado inferior derecho -->
+          <svg
+            class="hero-botanical hero-botanical--right"
+            viewBox="0 0 120 120"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M8 108C20 72 44 42 84 18"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-linecap="round"
+            />
+            <path
+              d="M28 76C18 68 18 54 30 48C38 56 38 68 28 76Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <path
+              d="M46 56C44 42 52 32 66 30C66 44 58 52 46 56Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <path
+              d="M36 74C52 72 62 64 68 50C54 50 44 58 36 74Z"
+              stroke="currentColor"
+              stroke-width="0.9"
+            />
+            <circle cx="90" cy="14" r="2.2" fill="currentColor" />
+            <circle cx="100" cy="24" r="1.4" fill="currentColor" opacity="0.65" />
+          </svg>
+
+          <p class="hero-preline hero-enter hero-enter-1" id="heroPreline">
+            Hoy celebramos a alguien muy especial
+          </p>
+
+          <div class="hero-rule hero-enter hero-enter-2" aria-hidden="true"></div>
+
+          <h1 class="hero-title hero-enter hero-enter-3" id="heroHeading">
+            <span class="hero-greeting" id="heroGreeting">Feliz cumpleaños,</span>
+            <span class="hero-name" id="heroName">Luz Yesenia</span>
+          </h1>
+
+          <p class="hero-phrase hero-enter hero-enter-4" id="heroPhrase">
+            Hoy es un día especial porque celebra su cumpleaños una persona que merece toda la
+            felicidad del mundo.
+          </p>
+
+          <button
+            type="button"
+            class="btn-primary hero-enter hero-enter-5"
+            id="openSurpriseBtn"
+          >
+            <span id="heroButtonLabel">Abrir mi sorpresa</span>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 3.2V12.8M8 12.8L4 8.8M8 12.8L12 8.8"
+                stroke="currentColor"
+                stroke-width="1.25"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <p class="hero-byline hero-enter hero-enter-6">
+            Con cariño, <span id="heroSender">Anderson Huaman Machaca</span>
+          </p>
+        </div>
+
+        <a
+          class="hero-scroll-cue hero-enter hero-enter-6"
+          href="#carta"
+          aria-label="Desplazarse a la carta"
+        >
+          <span>Descubrir</span>
+          <span class="scroll-line" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <!-- CITA EDITORIAL DE TRANSICIÓN -->
+      <section class="interlude" aria-label="Frase especial">
+        <p class="interlude-quote reveal" id="interludeQuote">
+          Hay personas que hacen más bonito el mundo con tan solo existir.
+        </p>
+        <svg
+          class="interlude-ornament reveal"
+          viewBox="0 0 80 18"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path d="M2 9H30" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
+          <path
+            d="M40 3L42.2 7.2L46.8 9L42.2 10.8L40 15L37.8 10.8L33.2 9L37.8 7.2L40 3Z"
+            stroke="currentColor"
+            stroke-width="0.9"
+            stroke-linejoin="round"
+          />
+          <path d="M50 9H78" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" />
+        </svg>
+      </section>
+
+      <!-- CARTA DE CUMPLEAÑOS -->
+      <section class="letter-section" id="carta" aria-labelledby="letterHeading">
+        <div class="section-heading-group reveal">
+          <h2 class="section-title" id="letterHeading">Una carta para ti</h2>
+          <p class="section-subtitle">
+            Palabras sencillas, escritas con respeto y mucho cariño en tu día.
+          </p>
+        </div>
+
+        <div class="envelope-stage reveal">
+          <!-- Sobre sellado con lacre -->
+          <div class="envelope-cover" id="envelopeCover">
+            <div class="envelope-content">
+              <p class="envelope-hint">Para</p>
+              <p class="envelope-address" id="envelopeRecipient">Luz Yesenia Huaman</p>
+
+              <button
+                type="button"
+                class="wax-seal-btn"
+                id="waxSealBtn"
+                aria-label="Romper el sello y abrir la carta"
+                aria-expanded="false"
+                aria-controls="letterPaper"
+              >
+                <span id="waxMonogram">LY</span>
+              </button>
+
+              <p class="envelope-hint">Pulsa el sello para abrir la carta</p>
+            </div>
+          </div>
+
+          <!-- Pliego abierto de la carta -->
+          <article
+            class="letter-paper"
+            id="letterPaper"
+            aria-label="Carta de cumpleaños de Anderson para Luz Yesenia"
+          >
+            <div class="letter-top">
+              <h3 class="letter-salutation" id="letterSalutation">Querida Luz Yesenia,</h3>
+              <span class="letter-date" id="letterDate">En tu cumpleaños</span>
+            </div>
+
+            <div class="letter-body" id="letterBody"></div>
+
+            <footer class="letter-signature">
+              <div>
+                <p class="signature-closing" id="letterClosing">Con mucho cariño,</p>
+                <p class="signature-name" id="letterSender">Anderson Huaman Machaca</p>
+              </div>
+              <button type="button" class="letter-fold-btn" id="foldLetterBtn">
+                Volver a guardar en el sobre
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- GALERÍA EDITORIAL TIPO ÁLBUM -->
+      <section class="gallery-section" id="album" aria-labelledby="albumHeading">
+        <div class="gallery-inner">
+          <div class="section-heading-group reveal">
+            <h2 class="section-title" id="albumHeading">Álbum de momentos</h2>
+            <p class="section-subtitle">
+              Láminas editoriales preparadas para atesorar fotografías reales cuando desees
+              incorporarlas.
+            </p>
+          </div>
+
+          <div class="album-grid" id="albumGrid"></div>
+
+          <p class="gallery-note reveal">
+            Al abrir cualquier lámina puedes verla en tamaño ampliado o cargar una vista previa
+            local desde tu dispositivo.
+          </p>
+        </div>
+      </section>
+
+      <!-- MOMENTOS ESPECIALES -->
+      <section class="moments-section" id="momentos" aria-labelledby="momentsHeading">
+        <div class="moments-inner">
+          <div class="section-heading-group reveal">
+            <h2 class="section-title" id="momentsHeading">Tres motivos para celebrar hoy</h2>
+            <p class="section-subtitle">
+              Pequeñas certezas que hacen que tu cumpleaños merezca una celebración inolvidable.
+            </p>
+          </div>
+
+          <div class="moments-list" id="momentsList"></div>
+        </div>
+      </section>
+
+      <!-- DESEO FINAL -->
+      <section class="wish-section" id="deseo" aria-labelledby="wishHeading">
+        <div class="wish-inner reveal">
+          <svg
+            class="wish-star"
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              d="M16 2L18.6 12.2L29 16L18.6 19.8L16 30L13.4 19.8L3 16L13.4 12.2L16 2Z"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-linejoin="round"
+            />
+          </svg>
+
+          <h2 class="sr-only" id="wishHeading">Deseo final de cumpleaños</h2>
+
+          <blockquote class="wish-quote" id="wishQuote">
+            “Que la vida te regale tantos motivos para sonreír como los que tú puedes regalar a
+            los demás.”
+          </blockquote>
+
+          <div class="wish-rule" aria-hidden="true"></div>
+
+          <p class="wish-closing" id="wishClosing">Con mucho cariño,</p>
+          <p class="wish-signature" id="wishSignature">Anderson Huaman Machaca</p>
+
+          <button type="button" class="btn-top" id="backToTopBtn">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 16 16"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M8 12.8V3.2M8 3.2L4 7.2M8 3.2L12 7.2"
+                stroke="currentColor"
+                stroke-width="1.25"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Volver al inicio</span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Edición especial de cumpleaños · Dedicado a
+        <span id="footerRecipient">Luz Yesenia Huaman</span> por
+        <span id="footerSender">Anderson Huaman Machaca</span>
+      </p>
+    </footer>
+
+    <!-- Modal Lightbox para visualización ampliada de la galería -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+      aria-hidden="true"
+    >
+      <div class="lightbox-dialog">
+        <div class="lightbox-header">
+          <span class="lightbox-roman" id="lightboxRoman">Lámina I</span>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Cerrar visualización ampliada"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 6L18 18M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="lightbox-stage" id="lightboxStage"></div>
+
+        <div class="lightbox-footer">
+          <div>
+            <h3 class="lightbox-title" id="lightboxTitle">Una luz propia</h3>
+            <p class="lightbox-caption" id="lightboxCaption">
+              Espacio reservado para tu fotografía favorita.
+            </p>
+          </div>
+
+          <div class="lightbox-controls">
+            <label class="upload-label" for="lightboxFileInput">
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 16V4M12 4L7 9M12 4L17 9M4 17V19C4 20.1 4.9 21 6 21H18C19.1 21 20 20.1 20 19V17"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span>Probar foto local</span>
+              <input type="file" id="lightboxFileInput" accept="image/*" />
+            </label>
+
+            <button
+              type="button"
+              class="lightbox-nav-btn"
+              id="lightboxPrev"
+              aria-label="Lámina anterior"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 6L9 12L15 18"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              class="lightbox-nav-btn"
+              id="lightboxNext"
+              aria-label="Siguiente lámina"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M9 6L15 12L9 18"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aviso sutil -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="config.js"></script>
+    <script src="js/audio.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
