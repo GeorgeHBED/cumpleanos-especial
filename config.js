@@ -30,8 +30,8 @@ window.CUMPLEANOS_CONFIG = {
       'Hoy quiero desearte un cumpleaños muy feliz y decirte lo agradecido que estoy por tenerte en mi vida, espero que pases un día muy bonito y que nunca te falten motivos para sonreír.',
       'Me siento feliz de compartir mis días contigo y de tener a mi lado a una persona tan especial, gracias por tu cariño, tu compañía y por todos esos momentos que poco a poco se convierten en recuerdos bonitos.',
       'Deseo que este nuevo año de vida te traiga mucha salud alegría y que puedas cumplir todo lo que te propongas porque mereces que te pasen cosas bonitas y que la vida siempre te sorprenda para bien.',
-      'También quiero desearte una hermosa Navidad, que esta fecha esté llena de amor, tranquilidad y felicidad, y que podamos seguir compartiendo juntos muchos momentos como este.',
-      'Espero que sigamos caminando juntos, apoyándonos en los buenos y malos momentos y disfrutando de todo lo que todavía nos queda por vivir porque uno de los regalos más bonitos es poder compartir la vida contigo.',
+      'También quiero desearte una hermosa Navidad que esta fecha esté llena de amor tranquilidad y felicidad y que podamos seguir compartiendo juntos muchos momentos como este.',
+      'Espero que sigamos caminando juntos apoyándonos en los buenos y malos momentos y disfrutando de todo lo que todavía nos queda por vivir porque uno de los regalos más bonitos es poder compartir la vida contigo.',
       'Feliz cumpleaños y feliz Navidad te quiero mucho y deseo de corazón que siempre seas feliz.'
     ],
     closing: 'Con mucho cariño,',
