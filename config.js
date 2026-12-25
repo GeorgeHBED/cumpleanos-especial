@@ -40,46 +40,46 @@ window.CUMPLEANOS_CONFIG = {
   // Galería editorial tipo álbum.
   // Cuando tengas fotografías reales, guárdalas en la carpeta "images/"
   // y coloca la ruta en `src`, por ejemplo: 'images/foto-1.jpg'
-  gallery: [
+    gallery: [
     {
       id: 'lamina-1',
       roman: 'Lámina I',
       title: 'Una luz propia',
-      caption: 'Espacio reservado para tu fotografía favorita.',
+      caption: 'Quería guardar esta foto porque me gusta mucho y porque tú eres parte de esos pequeños detalles que hacen especial la vida.',
       aspect: 'portrait',
       tone: 'blush',
-      src: '',
-      alt: 'Espacio editorial reservado para la primera fotografía de Luz Yesenia',
+      src: 'images/foto-1.webp',
+      alt: 'Retrato frente al espejo',
     },
     {
       id: 'lamina-2',
       roman: 'Lámina II',
-      title: 'Instante de calma',
-      caption: 'Un momento especial listo para guardar aquí.',
+      title: 'Momentos para recordar',
+      caption: 'Ojalá pudiera acompañarte a conocer muchos lugares más y seguir sumando recuerdos bonitos.',
       aspect: 'landscape',
       tone: 'champagne',
-      src: '',
-      alt: 'Espacio editorial reservado para la segunda fotografía de Luz Yesenia',
+      src: 'images/foto-2.webp',
+      alt: 'Recuerdo disfrutando de un paisaje de montaña',
     },
     {
       id: 'lamina-3',
       roman: 'Lámina III',
-      title: 'Sonrisa sincera',
-      caption: 'Un recuerdo para volver a sonreír cuando lo veas.',
+      title: 'Juntos en el camino',
+      caption: 'Me alegra que existan momentos como este, porque son recuerdos que siempre voy a querer conservar.',
       aspect: 'portrait',
       tone: 'rose-soft',
-      src: '',
-      alt: 'Espacio editorial reservado para la tercera fotografía de Luz Yesenia',
+      src: 'images/foto-3.webp',
+      alt: 'Fotografía de la pareja en la montaña',
     },
     {
       id: 'lamina-4',
       roman: 'Lámina IV',
-      title: 'Nuevo capítulo',
-      caption: 'Una página en blanco para las alegrías que vienen.',
+      title: 'Una sonrisa especial',
+      caption: 'Espero que nunca te falten razones para sonreír. Te mereces muchísimas cosas bonitas.',
       aspect: 'square',
       tone: 'ivory',
-      src: '',
-      alt: 'Espacio editorial reservado para la cuarta fotografía de Luz Yesenia',
+      src: 'images/foto-4.webp',
+      alt: 'Retrato en un parque',
     },
   ],
 
@@ -87,17 +87,17 @@ window.CUMPLEANOS_CONFIG = {
   moments: [
     {
       title: 'Una sonrisa que ilumina',
-      body: 'Hay gestos sencillos que tienen el don de volver más amable cualquier día. Tu manera de sonreír y transmitir calidez merece celebrarse hoy y siempre.',
+      body: 'Hay algo en tu sonrisa que siempre consigue alegrarme el día. Me encanta esa forma que tienes de transmitir tanta calidez sin siquiera intentarlo. Nunca quiero que pierdas esa alegría que te hace tan especial.',
       note: 'Primera intención',
     },
     {
       title: 'Una persona extraordinaria',
-      body: 'Entre la prisa del mundo, coincidir con alguien que irradia nobleza, respeto y sensibilidad es un verdadero regalo. Eres alguien digna de admirar.',
+      body: 'Con el tiempo he podido conocer un poquito más de la gran persona que eres, y cada vez admiro más tu nobleza, tu forma de ser y ese corazón tan bonito que tienes. Me siento afortunado de tenerte en mi vida.',
       note: 'Segunda intención',
     },
     {
       title: 'Un nuevo año lleno de posibilidades',
-      body: 'Que este nuevo comienzo te regale sueños que florezcan, decisiones que te acerquen a tu paz y pequeños momentos que se vuelvan inolvidables.',
+      body: 'Deseo de corazón que este nuevo año venga lleno de cosas bonitas para ti. Quiero verte cumplir tus sueños, alcanzar tus metas y disfrutar de cada momento. Ojalá la vida te devuelva toda esa felicidad que mereces.',
       note: 'Tercera intención',
     },
   ],
